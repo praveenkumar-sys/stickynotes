@@ -1,0 +1,116 @@
+/* Reset */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;
+  color: #333;
+  overflow-x: hidden;
+}
+
+header {
+  background: #6a11cb;  /* Purple gradient */
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  padding: 20px 40px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 1.5px;
+  user-select: none;
+}
+
+#addNoteBtn {
+  background: #ff6f91;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 50px;
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 6px 10px rgba(255, 111, 145, 0.6);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#addNoteBtn:hover {
+  background: #ff3f72;
+  transform: scale(1.05);
+}
+
+#notesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px;
+  gap: 24px;
+  justify-content: center;
+}
+
+/* Each sticky note */
+.note {
+  width: 230px;
+  min-height: 220px;
+  border-radius: 16px;
+  padding: 18px 20px 24px;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  resize: both;
+  overflow: auto;
+  cursor: grab;
+  user-select: none;
+  transition: transform 0.15s ease;
+}
+
+.note:active {
+  cursor: grabbing;
+  transform: scale(1.05);
+}
+
+/* The colored textarea */
+.note textarea {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  resize: none;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Delete button */
+.deleteBtn {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: rgba(255, 0, 50, 0.85);
+  border: none;
+  color: white;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(255, 0, 50, 0.6);
+  transition: background 0.3s ease;
+  user-select: none;
+}
+
+.deleteBtn:hover {
+  background: #ff0011;
+}
